@@ -1,4 +1,4 @@
-# 后台管理系统 Admin System
+# A后台管理系统 Admin System
 
 一个基于 Spring Boot 2.0 + React 18 + Ant Design 5 的现代化后台管理系统，采用前后端分离架构，支持完整的 RBAC 权限管理。
 
